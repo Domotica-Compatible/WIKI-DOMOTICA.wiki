@@ -1,4 +1,4 @@
-- [Web de Carlos Sahuquillo] (https://sahuquillo.org)
+- [Web de Carlos Sahuquillo](https://sahuquillo.org)
 - [Youtube](https://www.youtube.com/channel/UCP25fNKIKilKDaEHAcySJeQ)
 - [Podcast](https://www.ivoox.com/podcast-domotica-compatible_sq_f11161752_1.html)
 
