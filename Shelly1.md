@@ -13,8 +13,7 @@ El Shelly 1 sirve para controlar una línea (luz, interruptor, etc.)
 
 * **Comunicación**: WiFI 2.4GHz
 * **Tecnologías soportadas**: [Alexa](Alexa) y [Google Home](GoogleHome). Se puede [flashear](Flashear-un-Shelly) para usarlo en [HomeKit](HomeKit)
-* **Webs**: https://shellyspain.com/index.php
-            https://shelly.cloud/products/shelly-1-smart-home-automation-relay/
+* **Web**: https://shelly.cloud/products/shelly-1-smart-home-automation-relay/
 * **Dónde comprar**:
   * https://shellyspain.com/index.php
 
