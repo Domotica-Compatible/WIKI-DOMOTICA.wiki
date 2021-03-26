@@ -1,0 +1,14 @@
+En esta página encontrarás un resumen de las tecnologías que ahora mismo hay en el mercado:
+
+# Tecnologías domóticas
+
+- Homekit
+- Google Home
+- Alexa
+
+# Tecnologías de transmisión:
+
+- Zigbee
+- Thread
+- KNX
+- Thread
