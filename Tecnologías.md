@@ -2,7 +2,7 @@ En esta página encontrarás un resumen de las tecnologías que ahora mismo hay 
 
 # Tecnologías domóticas
 
-- Homekit
+- [Homekit](Homekit)
 - Google Home
 - Alexa
 
