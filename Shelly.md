@@ -4,4 +4,4 @@ Shelly es una marca que tiene dispositivos de control que funcionan por WIFI 2.4
 
 - [Shelly 1](Shelly1)
 
-_La mayoría de estos relés se pueden [flashear](Flashear_un_shelly) para usar en [HomeKit](HomeKit)_
+_La mayoría de estos relés se pueden [flashear](Flashear-un-Shelly) para usar en [HomeKit](HomeKit)_
