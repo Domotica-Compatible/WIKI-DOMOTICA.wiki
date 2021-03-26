@@ -4,7 +4,7 @@ Bienvenido a la WIKI de DOMÓTICA COMPATIBLE!
 
 Aquí podrás ver:
 
-- [Primeros pasos](Primeros pasos): Por dónde empiezo
+- [Empezando](Empezando): Por dónde empiezo
 - [Tecnologías](Tecnologías): ¿qué tecnologías hay disponibles? ¿Cómo funcionan?
 - [Aplicaciones](Aplicaciones): Apps para controlar los dispositivos, para crear reglas...
 - [Dispositivos](Dispositivos): ¡Cacharritos! 
