@@ -3,8 +3,8 @@
 ## Central de Accesorios
 
 - [HomePod Mini](HomePod-Mini) 
-- [Aqara Hub](Aqara Hub)
-- [Tradfri Hub](Tradfri Hub) 
+- [Aqara Hub](Aqara-Hub)
+- [Tradfri Hub](Tradfri-Hub) 
 
 ## Relés
 
