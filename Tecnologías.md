@@ -3,12 +3,12 @@ En esta página encontrarás un resumen de las tecnologías que ahora mismo hay 
 # Tecnologías domóticas
 
 - [Homekit](Homekit)
-- Google Home
-- Alexa
+- [Google Home](GoogleHome)
+- [Alexa](Alexa)
 
 # Tecnologías de transmisión:
 
-- Zigbee
-- Thread
-- KNX
-- Thread
+- [Zigbee](Zigbee)
+- [Thread](Thread)
+- [KNX](KNX)
+- [ZWave](ZWave)
