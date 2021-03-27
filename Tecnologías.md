@@ -11,4 +11,6 @@ En esta página encontrarás un resumen de las tecnologías que ahora mismo hay 
 - [Zigbee](Zigbee)
 - [Thread](Thread)
 - [KNX](KNX)
-- [ZWave](ZWave)
+- [ZWave](ZWave)  
+- [Bluetooth](Bluetooth)
+- [Wi-Fi](WiFi)
