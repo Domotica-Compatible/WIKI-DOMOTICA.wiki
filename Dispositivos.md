@@ -1,4 +1,8 @@
 # Dispositivos 
+## Sistemas Domóticos
+- [Legrand Valeno Next](https://www.legrand.es/valena-next/). Usa el protocolo Zigbee 3.0.  
+Un video de Youtube donde se explica todo el sistema: (https://www.youtube.com/watch?v=2TOxPMf07V8)
+
 
 ## Central de Accesorios
 
