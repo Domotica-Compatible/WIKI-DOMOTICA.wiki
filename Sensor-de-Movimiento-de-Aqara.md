@@ -1,10 +1,10 @@
 # Descripción
 
-El Sensor de Presencia sirve para detectar cuándo hay alguien cerca. Puede servir para un sistema de seguridad o para automatizar otros dispositivos en base a presencia.
+El Sensor de Movimiento sirve para detectar cuándo hay alguien cerca. Puede servir para un sistema de seguridad o para automatizar otros dispositivos en base a presencia.
 
 Es capaz de detectar luminosidad además de movimiento pero la luminosidad solo aparece en la App de Aqara
 
-![Aqara sensor presencia](https://cnbj2.fds.api.xiaomi.com/cdn/website/aqara/en/images/motion_sensor_en-pc-product1.jpg)
+![Aqara sensor movimiento](https://cnbj2.fds.api.xiaomi.com/cdn/website/aqara/en/images/motion_sensor_en-pc-product1.jpg)
 
 # Qué necesitas para conectarlo
 
