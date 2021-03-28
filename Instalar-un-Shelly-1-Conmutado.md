@@ -7,7 +7,7 @@ Si queremos que los interruptores sigan funcionando, habría que:
 ## Qué cables necesitas
 
 - Un cable neutro: suele ser azul.
-- Un cable de fase para alimentar la luz y el Shelly [Shelly1](Shelly1)
+- Un cable de fase para alimentar la luz y e [Shelly1](Shelly1)
 - Identificar el cable que sale del último interruptor hasta la luz que quieres automatizar. 
 
 El esquema con 3 interruptores sería el siguiente:
@@ -28,4 +28,4 @@ Hay dos formas:
  - Si hay 3 o más, abres los interruptores. El primero y el último tienen solo 3 cables. Descarta el resto.
  - Cuando tengas solo dos con 3 cables, haz la prueba de encender y apagar. 
 
-Tienes que encontrar la caja de registro donde pasa el cable de la lámpara, e instalar ahí el Shelly.
+Tienes que encontrar la caja de registro donde pasa el cable de la lámpara, e instalar ahí el [Shelly1](Shelly1).
