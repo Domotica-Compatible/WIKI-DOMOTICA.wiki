@@ -23,4 +23,4 @@ Los relés sirven para conmutar una línea -como hace un interruptor-. Permiten 
 
 Para detectar cuándo hay alguien:
 
-- [Sensor de Presencia de Aqara](Sensor-de-Presencia-de-Aqara)
+- [Sensor de Movimiento de Aqara](Sensor-de-Movimiento-de-Aqara)
