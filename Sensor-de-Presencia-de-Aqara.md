@@ -8,7 +8,7 @@ Es capaz de detectar luminosidad además de movimiento pero la luminosidad solo 
 
 # Qué necesitas para conectarlo
 
-* Un HUB de Aqara, aunque es posible hacerlo también desde un sistema con [zigbee2mqtt](https://www.zigbee2mqtt.io)
+* Un [HUB de Aqara](Aqara-Hub), aunque es posible hacerlo también desde un sistema con [zigbee2mqtt](https://www.zigbee2mqtt.io)
 
 # Ficha técnica
 
