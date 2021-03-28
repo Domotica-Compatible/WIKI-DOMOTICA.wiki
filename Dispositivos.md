@@ -2,7 +2,7 @@
 ## Sistemas Domóticos
 - [Legrand Valeno Next](https://www.legrand.es/valena-next/). Usa el protocolo Zigbee 3.0.  
 Un video de Youtube donde se explica todo el sistema: (https://www.youtube.com/watch?v=2TOxPMf07V8)
-
+- [Shelly](Shelly): Un clásico.
 
 ## Central de Accesorios
 
@@ -14,7 +14,7 @@ Un video de Youtube donde se explica todo el sistema: (https://www.youtube.com/w
 
 Los relés sirven para conmutar una línea -como hace un interruptor-. Permiten automatizar, por ejemplo, una luz sin necesidad de cambiar los interruptores.
 
-- [Shelly](Shelly): Un clásico.
+- [Shelly1](Shelly1): Un clásico.
 - [Shelly 2.5](Shelly2): Si uno es bueno, dos es mejor!.
 
 ## Sensores
