@@ -14,7 +14,7 @@ Automatizar las luces de forma que se enciendan cuando alguien pasa por un pasil
 - Instalamos el Shelly -o el interruptor- para poder controlar las luces de la estancia en cuestión. 
 - Colocamos el sensor en un punto estratégico para que detecte esa estancia. Hay que ir con cuidado porque son bastante sensibles y pueden detectar casi todo lo que tengan a la vista.
 
-## Automatización
+## Automatización
 
 Con la App que queramos automatizar generamos unas reglas simples:
 
