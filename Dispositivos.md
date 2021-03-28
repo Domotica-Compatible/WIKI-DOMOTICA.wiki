@@ -17,9 +17,9 @@ Los relés sirven para conmutar una línea -como hace un interruptor-. Permiten 
 - [Shelly](Shelly): Un clásico.
 - [Shelly 2.5](Shelly2): Si uno es bueno, dos es mejor!.
 
-## Sensores
+## Sensores
 
-### Presencia
+### Presencia
 
 Para detectar cuándo hay alguien:
 
