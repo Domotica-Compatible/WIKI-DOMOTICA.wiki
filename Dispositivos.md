@@ -16,7 +16,7 @@ Los relés sirven para conmutar una línea -como hace un interruptor-. Permiten 
 
 - [Shelly 1](Shelly1): Un clásico.
 - [Shelly 2.5](Shelly2): Si uno es bueno, dos es mejor!.
-- [Aqara Wireless Relay](AqaraR2): Relé doble inalámbrico de Aqara.
+- [Aqara Wireless Relay](https://npirtube.com/ya-es-posible-comprar-el-primer-rele-compatible-con-la-domotica-de-xiaomi/): Relé doble inalámbrico de Aqara.
 
 ## Sensores
 
