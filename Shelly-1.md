@@ -19,5 +19,5 @@ El Shelly 1 sirve para controlar una línea (luz, interruptor, etc.)
 
 # Relacionado:
 
-[Controlar un punto de luz con un Shelly1](Controlar-un-punto-de-luz-con-un-Shelly1)
-[Controlar un punto de luz con un Shelly1 con interruptores conmutados](Instalar-un-Shelly-1-Conmutado)
+* [Controlar un punto de luz con un Shelly1](Controlar-un-punto-de-luz-con-un-Shelly1)
+* [Controlar un punto de luz con un Shelly1 con interruptores conmutados](Instalar-un-Shelly-1-Conmutado)
