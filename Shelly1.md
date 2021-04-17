@@ -1,1 +1,1 @@
-[Instalación básica Shelly 1](https://github.com/Domotica-Compatible/WIKI-DOMOTICA/blob/main/documentos/Shelly_1_montaje_v2.pdf)
+Documento donde explica como añadir un shelly 1 para controlar un punto de luz.[PDF](https://github.com/Domotica-Compatible/WIKI-DOMOTICA/blob/main/documentos/Shelly_1_montaje_v2.pdf). 
