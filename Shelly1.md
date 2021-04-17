@@ -1,0 +1,1 @@
+[Instalación básica Shelly 1](https://github.com/Domotica-Compatible/WIKI-DOMOTICA/blob/main/documentos/Shelly_1_montaje_v2.pdf)
