@@ -17,3 +17,6 @@ El Shelly 1 sirve para controlar una línea (luz, interruptor, etc.)
 * **Dónde comprar**:
   * https://shellyspain.com/index.php
 
+# Relacionado:
+
+[Controlar un punto de luz con un Shelly1](Controlar-un-punto-de-luz-con-un-Shelly1)
