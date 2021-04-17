@@ -14,7 +14,7 @@ Un video de Youtube donde se explica todo el sistema: (https://www.youtube.com/w
 
 Los relés sirven para conmutar una línea -como hace un interruptor-. Permiten automatizar, por ejemplo, una luz sin necesidad de cambiar los interruptores.
 
-- [Shelly1](Shelly1): Un clásico.
+- [Shelly 1](Shelly1): Un clásico.
 - [Shelly 2.5](Shelly2): Si uno es bueno, dos es mejor!.
 - [Aqara Wireless Relay](AqaraR2): Relé doble inalámbrico de Aqara.
 
