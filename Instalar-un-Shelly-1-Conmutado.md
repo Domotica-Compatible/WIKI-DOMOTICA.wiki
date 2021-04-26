@@ -29,3 +29,9 @@ Hay dos formas:
  - Cuando tengas solo dos con 3 cables, haz la prueba de encender y apagar. 
 
 Tienes que encontrar la caja de registro donde pasa el cable de la lámpara, e instalar ahí el [Shelly1](Shelly1).
+
+--- 
+
+Video de cómo hacerlo:
+
+[![VIDEO](http://img.youtube.com/vi/66d6_c1esCE/0.jpg)](https://www.youtube.com/watch?v=66d6_c1esCE "[DOMÓTICA] Instalar Shelly 1 con Interruptores Conmutados")
