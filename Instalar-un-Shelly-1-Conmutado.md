@@ -14,6 +14,10 @@ El esquema con 3 interruptores sería el siguiente:
 
 ![Esquema conmutado](https://github.com/Domotica-Compatible/WIKI-DOMOTICA/blob/main/fotos/shelly_conmutado.png?raw=true)
 
+Video de cómo conectarlo:
+
+[![VIDEO](http://img.youtube.com/vi/66d6_c1esCE/0.jpg)](https://www.youtube.com/watch?v=66d6_c1esCE "[DOMÓTICA] Instalar Shelly 1 con Interruptores Conmutados")
+
 ## Cómo se hace
 
 Lo normal es que detrás de los interruptores no tengas neutro, y es posible que poco espacio, así que lo más fácil es instalar el Shelly en una caja de registro o junto a la lámpara. Lo más fácil suele ser la caja, ya que al converger cables es más probable que tengas todo lo que necesitas. 
@@ -29,9 +33,3 @@ Hay dos formas:
  - Cuando tengas solo dos con 3 cables, haz la prueba de encender y apagar. 
 
 Tienes que encontrar la caja de registro donde pasa el cable de la lámpara, e instalar ahí el [Shelly1](Shelly1).
-
---- 
-
-Video de cómo hacerlo:
-
-[![VIDEO](http://img.youtube.com/vi/66d6_c1esCE/0.jpg)](https://www.youtube.com/watch?v=66d6_c1esCE "[DOMÓTICA] Instalar Shelly 1 con Interruptores Conmutados")
